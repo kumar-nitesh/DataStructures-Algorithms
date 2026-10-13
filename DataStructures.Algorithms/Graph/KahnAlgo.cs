@@ -21,7 +21,7 @@ namespace DataStructures.Algorithms.Graph
         /// </summary>
         /// <param name="adjacencyList"></param>
         /// <param name="noOfVertices"></param>
-        private static List<int> Sort(AdjacencyList adjacencyList, int noOfVertices)
+        private static List<int> TopologicalSort(AdjacencyList adjacencyList, int noOfVertices)
         {
             int[] indegree = new int[noOfVertices];
             List<int> result = new List<int>();
@@ -86,7 +86,7 @@ namespace DataStructures.Algorithms.Graph
             graph.AddDirectedEdge(2, 3);
             graph.AddDirectedEdge(3, 1);
 
-            var result = Sort(graph, noOfVertices);
+            var result = TopologicalSort(graph, noOfVertices);
             result.ForEach(Console.WriteLine);
         }
     }
