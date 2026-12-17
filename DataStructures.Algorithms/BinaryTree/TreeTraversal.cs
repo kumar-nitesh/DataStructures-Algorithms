@@ -1,36 +1,10 @@
 ﻿namespace DataStructures.Algorithms.BinaryTree
 {
-    public static class SampleTree
+    public class TreeTraversal : IExecute
     {
-        public static void Traversal()
+        public void Execute()
         {
-            BinaryTree tree = new BinaryTree();
-            tree.Root = new Node(1);
-            tree.Root.Left = new Node(2);
-            tree.Root.Right = new Node(3);
-            tree.Root.Left.Left = new Node(4);
-            tree.Root.Left.Right = new Node(5);
 
-            Console.WriteLine("Preorder traversal ");
-            tree.PreOrder(tree.Root);
-
-            Console.WriteLine("\nInorder traversal ");
-            tree.InOrder(tree.Root);
-
-            Console.WriteLine("\nPostorder traversal ");
-            tree.PostOrder(tree.Root);
-        }
-
-        public static int Height()
-        {
-            BinaryTree tree = new BinaryTree();
-            tree.Root = new Node(1);
-            tree.Root.Left = new Node(2);
-            tree.Root.Right = new Node(3);
-            tree.Root.Left.Left = new Node(4);
-            tree.Root.Left.Right = new Node(5);
-
-            return tree.Height(tree.Root);
         }
 
         public static int Size()
@@ -67,20 +41,6 @@
             tree.Root.Left.Right = new Node(5);
 
             return tree.Max(tree.Root);
-        }
-
-        public static void LevelOrder()
-        {
-            BinaryTree tree = new BinaryTree();
-            tree.Root = new Node(1);
-            tree.Root.Left = new Node(2);
-            tree.Root.Right = new Node(3);
-            tree.Root.Left.Left = new Node(4);
-            tree.Root.Left.Right = new Node(5);
-
-            tree.LevelOrder(tree.Root);
-            Console.WriteLine("Optimized Level Order of the Binary Tree : ");
-            tree.LevelOrderOptimized(tree.Root);
         }
 
         public static void LeftView()

@@ -10,7 +10,7 @@
  * Space complexity : O(w)  w -> Maximum width of the tree
  ********************************************************************************************/
 
-namespace DataStructures.Algorithms.BinaryTree
+namespace DataStructures.Algorithms.BinaryTree.Traversal.BFS
 {
     public class ZigzagTraversal : IExecute
     {
@@ -54,6 +54,7 @@ namespace DataStructures.Algorithms.BinaryTree
                 int size = queue.Count;
                 var level = new int[size];
 
+                // Traverse all nodes at the current level
                 for (int i = 0; i < size; i++)
                 {
                     var node = queue.Dequeue();
